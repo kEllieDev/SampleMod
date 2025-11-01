@@ -1,0 +1,22 @@
+{
+  "List": [
+    {
+      "Id": {
+        "Source": "Sample",
+        "LocalId": 1
+      },
+      "Name": "Sample Mod Pack",
+      "Rarity": "Uncommon",
+      "Availabilities": "Shop",
+      "Keywords": "",
+      "Cards": [
+        {
+          "Source": "Sample",
+          "LocalId": 1
+        }
+      ]
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

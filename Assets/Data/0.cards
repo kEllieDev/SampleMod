@@ -1,0 +1,44 @@
+{
+  "List": [
+    {
+      "Id": {
+        "Source": "Sample",
+        "LocalId": 1
+      },
+      "Name": "Sample Mod Card",
+      "Cost": 0,
+      "IsInstant": true,
+      "Targets": 1,
+      "Targeting": "Enemy",
+      "Type": "Attack",
+      "Rarity": "Common",
+      "Availabilities": "Shop",
+      "Keywords": "instant",
+      "Effect": {
+        "Script": "",
+        "Power": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Actions": [
+        {
+          "Type": "Attack",
+          "Power": {
+            "Min": 1,
+            "Max": 15
+          },
+          "Effect": {
+            "Script": "",
+            "Power": {
+              "Min": 1,
+              "Max": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}
