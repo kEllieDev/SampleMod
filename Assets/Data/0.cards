@@ -14,13 +14,7 @@
       "Rarity": "Common",
       "Availabilities": "Shop",
       "Keywords": "instant",
-      "Effect": {
-        "Script": "",
-        "Power": {
-          "Min": 1,
-          "Max": 1
-        }
-      },
+      "Effects": [],
       "Actions": [
         {
           "Type": "Attack",
@@ -28,13 +22,7 @@
             "Min": 1,
             "Max": 15
           },
-          "Effect": {
-            "Script": "",
-            "Power": {
-              "Min": 1,
-              "Max": 1
-            }
-          }
+          "Effects": []
         }
       ]
     }
